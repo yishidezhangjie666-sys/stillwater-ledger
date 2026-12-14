@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stillwater Ledger</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand"><i></i>Stillwater Ledger</div>
+<div id="clock"></div><div id="count"></div><div id="gold"></div>
+<button data-key="m" id="mute">Sound on</button>
+<button data-key="p" aria-label="Pause">Ⅱ</button>
+</header>
+<main>
+<section>
+<canvas id="lake" data-key="act" aria-label="Fishing lake"></canvas>
+<div id="meters" data-key="act"><div id="signal"></div><div id="gauges"></div></div>
+</section>
+<aside>
+<h2>Day ledger <span id="day"></span></h2>
+<div id="list"></div>
+<div id="total"></div>
+<div id="gear"></div>
+<nav><button data-key="j">Journal <kbd>J</kbd></button><button data-key="s">Shop <kbd>S</kbd></button></nav>
+</aside>
+</main>
+<div id="overlay" hidden><article id="panel"></article></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
